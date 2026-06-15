@@ -1,0 +1,18 @@
+<Solution>
+  <Project Path="Ex100/Ex100.csproj" />
+  <Project Path="ex88/ex88.csproj" />
+  <Project Path="ex89/ex89.csproj" />
+  <Project Path="ex90/ex90.csproj" />
+  <Project Path="Ex91/Ex91.csproj" />
+  <Project Path="Ex92/Ex92.csproj" />
+  <Project Path="EX93/EX93.csproj" />
+  <Project Path="Ex94/Ex94A.csproj" />
+  <Project Path="Ex94B/Ex94B.csproj" />
+  <Project Path="Ex94C/Ex94C.csproj" />
+  <Project Path="Ex94D/Ex94D.csproj" />
+  <Project Path="Ex95/Ex95.csproj" />
+  <Project Path="Ex96/Ex96.csproj" />
+  <Project Path="Ex97/Ex97.csproj" />
+  <Project Path="Ex98/Ex98.csproj" />
+  <Project Path="Ex99/Ex99.csproj" />
+</Solution>
