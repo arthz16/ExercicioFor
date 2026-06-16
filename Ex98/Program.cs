@@ -1,4 +1,4 @@
-﻿Console.WriteLine("Número Quadrado Cubo");
+﻿Console.WriteLine("N Q C");
 
 for (int i = 0; i <= 10; i++)
 {

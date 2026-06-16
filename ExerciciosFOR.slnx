@@ -1,6 +1,10 @@
 <Solution>
   <Project Path="Ex100/Ex100.csproj" />
   <Project Path="Ex101/Ex101.csproj" Id="edbd8cf9-bc4f-4f9b-aa0a-58d0d00e4ead" />
+  <Project Path="Ex102/Ex102.csproj" Id="7b788d28-4d1f-4e6e-9e2c-f748180b65c0" />
+  <Project Path="Ex103/Ex103.csproj" Id="9b9be653-cb0c-4e8e-b123-3694e37deb24" />
+  <Project Path="Ex104/Ex104.csproj" Id="1c49cf43-edbc-42cf-80ee-b47ee80ba676" />
+  <Project Path="Ex105/Ex105.csproj" Id="4832f2d9-331c-4a33-882d-65da4b963798" />
   <Project Path="ex88/ex88.csproj" />
   <Project Path="ex89/ex89.csproj" />
   <Project Path="ex90/ex90.csproj" />
