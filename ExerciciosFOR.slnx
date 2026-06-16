@@ -1,5 +1,6 @@
 <Solution>
   <Project Path="Ex100/Ex100.csproj" />
+  <Project Path="Ex101/Ex101.csproj" Id="edbd8cf9-bc4f-4f9b-aa0a-58d0d00e4ead" />
   <Project Path="ex88/ex88.csproj" />
   <Project Path="ex89/ex89.csproj" />
   <Project Path="ex90/ex90.csproj" />
